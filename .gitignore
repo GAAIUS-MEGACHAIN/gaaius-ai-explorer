@@ -1,0 +1,6 @@
+# f3: Public Explorer .gitignore
+/node_modules/
+.next/
+.DS_Store
+.env
+*.log
